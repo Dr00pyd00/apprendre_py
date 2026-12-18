@@ -1,0 +1,10 @@
+# Environnement virtuel cree par uv
+.venv/
+
+# Cache de bytecode Python
+__pycache__/
+*.pyc
+
+# Caches des outils
+.pytest_cache/
+.ruff_cache/
